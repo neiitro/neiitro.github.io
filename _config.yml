@@ -1,0 +1,11 @@
+title: Neitro
+description: WEB · WAS · JENNIFER 기술지원 현장에서 겪은 이슈와 해결 과정을 기록합니다.
+url: "https://ehdrn9459.github.io"
+baseurl: ""
+lang: ko
+timezone: Asia/Seoul
+permalink: /:categories/:title/
+exclude: [README.md]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}

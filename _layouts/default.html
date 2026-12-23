@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.summary | default: site.description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+<nav>
+<a href="{{ '/web/' | relative_url }}">WEB</a>
+<a href="{{ '/was/' | relative_url }}">WAS</a>
+<a href="{{ '/jennifer/' | relative_url }}">JENNIFER</a>
+<a href="{{ '/about/' | relative_url }}">소개</a>
+</nav>
+</div></header>
+<main class="wrap">
+{{ content }}
+</main>
+<footer class="wrap">개인 블로그이며 소속 회사의 공식 입장이 아닙니다.</footer>
+</body>
+</html>

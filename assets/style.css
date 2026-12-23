@@ -1,0 +1,28 @@
+:root{--bg:#fff;--fg:#1c2326;--sub:#5a666b;--line:#d9dfe1;--code:#f2f5f5;--link:#0b6157;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#14191b;--fg:#e4e9ea;--sub:#9caab0;--line:#2f393d;--code:#1e2629;--link:#6cc7b8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+a{color:var(--link);text-underline-offset:3px}
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.brand{font-weight:800;font-size:21px;color:var(--fg);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 18px}
+nav a{color:var(--fg);text-decoration:none;font-size:15px;padding:6px 0}
+nav a:hover{color:var(--link);text-decoration:underline}
+main{padding-top:40px!important;padding-bottom:56px!important}
+h1{font-size:30px;line-height:1.35;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;line-height:1.4;margin:44px 0 12px}
+.lead,.posts p,time,.meta,.empty,footer{color:var(--sub)}
+.lead{margin:0}.meta{margin:0 0 6px;font-size:15px}
+.posts{list-style:none;padding:0;margin:16px 0 0}
+.posts li{padding:18px 0;border-top:1px solid var(--line)}
+.posts a{font-weight:700;font-size:19px;text-decoration:none}
+.posts a:hover{text-decoration:underline}
+.posts p{margin:4px 0;font-size:16px}.posts time{font-size:14px}
+code{font-family:Consolas,"D2Coding",Menlo,monospace;font-size:.9em;background:var(--code);padding:2px 5px;border-radius:3px}
+pre{background:var(--code);padding:16px;overflow-x:auto;border-radius:6px;line-height:1.55}
+pre code{padding:0;background:none;overflow-wrap:normal;word-break:normal}
+table{display:block;overflow-x:auto;border-collapse:collapse;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 14px 8px 0;text-align:left;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding-top:20px;padding-bottom:36px;font-size:14px}
