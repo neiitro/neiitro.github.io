@@ -1,14 +1,17 @@
 ---
 layout: default
 ---
+{% assign list = site.categories[page.category] %}{% assign groups = page.groups | split: "|" %}
 <div class="c-{{ page.category }}">
-<h1 class="pagehead"><span class="tile big">{% include icon.html name=page.category %}</span>{{ page.title }}</h1>
-<p class="lead">{{ page.summary }}</p>
-{% assign list = site.categories[page.category] %}
-{% if list %}{% assign groups = page.groups | split: "|" %}{% for g in groups %}{% assign items = list | where: "group", g | sort: "order" %}{% if items.size > 0 %}<h2>{% include emoji.html group=g %} {{ g }} <span class="count">{{ items.size }}</span></h2>
+<header class="band">{% include icon.html name=page.category %}<div><h1>{{ page.title }}</h1><p>{{ page.summary }}</p></div><b>{{ list.size | default: 0 }}건</b></header>
+{% if list %}<div class="split">
+<nav class="side" aria-label="주제"><p>주제</p>
+<ul>{% for g in groups %}{% assign items = list | where: "group", g %}{% if items.size > 0 %}<li><a href="#{{ g | slugify }}">{{ g }} <b>{{ items.size }}</b></a></li>{% endif %}{% endfor %}</ul></nav>
+<div>{% for g in groups %}{% assign items = list | where: "group", g | sort: "order" %}{% if items.size > 0 %}<section class="group" id="{{ g | slugify }}">
+<h2>{% include group-icon.html group=g %}{{ g }} <span class="count">{{ items.size }}건</span></h2>
 <ul class="posts">
-{% for post in items %}<li class="c-{{ post.categories | first }}"><span class="tile">{% include group-icon.html group=post.group %}</span><div><a href="{{ post.url | relative_url }}">{% include emoji.html group=post.group %} {{ post.title }}</a><p>{{ post.summary }}</p><span class="tags">{% for t in post.tags %}<a href="{{ '/search/' | relative_url }}?tag={{ t | url_encode }}">#{{ t }}</a>{% endfor %}</span></div></li>
-{% endfor %}</ul>
-{% endif %}{% endfor %}
-{% else %}<p class="empty">아직 등록된 글이 없습니다.</p>{% endif %}
+{% for post in items %}<li>{% include row.html post=post %}</li>
+{% endfor %}</ul></section>
+{% endif %}{% endfor %}</div>
+</div>{% else %}<p class="empty">아직 등록된 글이 없습니다.</p>{% endif %}
 </div>

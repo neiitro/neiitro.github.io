@@ -1,0 +1,16 @@
+# 첫 화면 "대표 글"에 보일 주제와 글입니다. posts에는 글 파일 이름에서 날짜를 뺀 부분을 적습니다.
+- name: WebLogic 패치·업그레이드
+  category: was
+  posts: [patch-third-party-nosuchmethoderror, ibm-jdk-rollback-hmacsha256]
+- name: AIX·IBM Java 환경
+  category: web
+  posts: [aix-ohs-installer-jvm-crash, aix-dbclient-patch-bash]
+- name: OHS TLS·SSL
+  category: web
+  posts: [ohs-x509trustmanager-nodemanager, ohs-1213-aes-cipher-name]
+- name: 메모리·스레드 장애
+  category: was
+  posts: [full-gc-cpu-heap-exhaustion, log4j-io-hang-stuck]
+- name: JENNIFER APM
+  category: jennifer
+  posts: [agent-old-jdk-jvm-crash, jdk17-external-call-twice]
