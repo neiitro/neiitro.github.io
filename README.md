@@ -1,7 +1,7 @@
 # Neitro
 
 WEB · WAS · JENNIFER 기술지원 현장에서 겪은 이슈와 해결 과정을 기록합니다.
-https://ehdrn9459.github.io
+https://neiitro.github.io
 
 ## 글 추가하기
 
