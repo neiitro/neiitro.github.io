@@ -27,3 +27,23 @@ table{display:block;overflow-x:auto;border-collapse:collapse;font-size:15px}
 th,td{border-bottom:1px solid var(--line);padding:8px 14px 8px 0;text-align:left;white-space:nowrap}
 footer{border-top:1px solid var(--line);padding-top:20px;padding-bottom:36px;font-size:14px}
 .count{color:var(--sub);font-size:16px;font-weight:400}
+:root{--web:#1d5fbf;--was:#a84a0c;--jennifer:#0b6157;--red:#b3262e;--amber:#8a5a00}
+@media (prefers-color-scheme:dark){:root{--web:#86b6ff;--was:#ffad75;--jennifer:#6cc7b8;--red:#ff9a9a;--amber:#f0c060}}
+.i{width:1.15em;height:1.15em;flex:none;vertical-align:-.22em}
+.c-web{--c:var(--web)}.c-was{--c:var(--was)}.c-jennifer{--c:var(--jennifer)}.c-about{--c:var(--sub)}
+nav a{display:inline-flex;align-items:center;gap:6px}nav .i{color:var(--c)}
+.tile{--t:var(--c);display:inline-grid;place-items:center;flex:none;width:36px;height:36px;border-radius:8px;color:var(--t);background:var(--code);background:color-mix(in srgb,var(--t) 13%,var(--bg))}
+.tile .i{width:20px;height:20px}.tile.big{width:48px;height:48px}.tile.big .i{width:28px;height:28px}
+.pagehead{display:flex;align-items:center;gap:14px}
+.posts li{display:flex;gap:16px}.posts li>div{min-width:0}.posts .tile{margin-top:3px}
+.posts a{color:var(--fg)}.posts a:hover{color:var(--c)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.card{display:grid;gap:4px;padding:18px;border:1px solid var(--line);border-radius:10px;color:var(--fg);text-decoration:none;line-height:1.5}
+.card:hover{border-color:var(--c)}.card b{margin-top:8px;font-size:18px}.card>span:last-child{color:var(--sub);font-size:15px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-bottom:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;color:var(--c);font-weight:700;text-decoration:none}
+article h2{display:flex;align-items:center;gap:12px}
+.s-symptom{--t:var(--red)}.s-cause{--t:var(--amber)}.s-action{--t:var(--web)}.s-prevent{--t:var(--jennifer)}.s-ref{--t:var(--sub)}
+.status{display:inline-block;margin:4px 0 0;padding:4px 12px;border-radius:6px;background:var(--code);font-size:15px}.status strong{margin-right:6px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+@media(max-width:520px){.card{padding:14px 12px}.card b{font-size:16px}.posts li{gap:12px}}

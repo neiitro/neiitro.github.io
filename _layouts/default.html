@@ -12,10 +12,10 @@
 <header class="top"><div class="wrap">
 <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
 <nav>
-<a href="{{ '/web/' | relative_url }}">WEB</a>
-<a href="{{ '/was/' | relative_url }}">WAS</a>
-<a href="{{ '/jennifer/' | relative_url }}">JENNIFER</a>
-<a href="{{ '/about/' | relative_url }}">소개</a>
+<a href="{{ '/web/' | relative_url }}" class="c-web">{% include icon.html name="web" %}WEB</a>
+<a href="{{ '/was/' | relative_url }}" class="c-was">{% include icon.html name="was" %}WAS</a>
+<a href="{{ '/jennifer/' | relative_url }}" class="c-jennifer">{% include icon.html name="jennifer" %}JENNIFER</a>
+<a href="{{ '/about/' | relative_url }}" class="c-about">{% include icon.html name="about" %}소개</a>
 </nav>
 </div></header>
 <main class="wrap">

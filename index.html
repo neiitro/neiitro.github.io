@@ -3,7 +3,12 @@ layout: default
 ---
 <h1>{{ site.title }}</h1>
 <p class="lead">{{ site.description }}</p>
+<div class="cards">
+<a class="card c-web" href="{{ '/web/' | relative_url }}"><span class="tile big">{% include icon.html name="web" %}</span><b>WEB</b><span>글 {{ site.categories.web.size | default: 0 }}건</span></a>
+<a class="card c-was" href="{{ '/was/' | relative_url }}"><span class="tile big">{% include icon.html name="was" %}</span><b>WAS</b><span>글 {{ site.categories.was.size | default: 0 }}건</span></a>
+<a class="card c-jennifer" href="{{ '/jennifer/' | relative_url }}"><span class="tile big">{% include icon.html name="jennifer" %}</span><b>JENNIFER</b><span>글 {{ site.categories.jennifer.size | default: 0 }}건</span></a>
+</div>
 <h2>최근 글</h2>
 <ul class="posts">
-{% for post in site.posts limit: 10 %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.summary }}</p><time>{{ post.categories | first | upcase }}, {{ post.date | date: '%Y-%m-%d' }}</time></li>
+{% for post in site.posts limit: 10 %}<li class="c-{{ post.categories | first }}"><span class="tile">{% include group-icon.html group=post.group %}</span><div><a href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.summary }}</p><time>{{ post.categories | first | upcase }}, {{ post.date | date: '%Y-%m-%d' }}</time></div></li>
 {% endfor %}</ul>

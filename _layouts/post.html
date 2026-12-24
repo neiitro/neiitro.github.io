@@ -1,8 +1,9 @@
 ---
 layout: default
 ---
-<article>
-<p class="meta">{{ page.categories | first | upcase }}, <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time></p>
+{% capture h0 %}><span class="tile s-symptom">{% include icon.html name="alert" %}</span>증상</h2>{% endcapture %}{% capture h1 %}><span class="tile s-cause">{% include icon.html name="search" %}</span>원인</h2>{% endcapture %}{% capture h2 %}><span class="tile s-cause">{% include icon.html name="search" %}</span>원인 (추정)</h2>{% endcapture %}{% capture h3 %}><span class="tile s-action">{% include icon.html name="wrench" %}</span>조치</h2>{% endcapture %}{% capture h4 %}><span class="tile s-prevent">{% include icon.html name="shield" %}</span>재발 방지</h2>{% endcapture %}{% capture h5 %}><span class="tile s-ref">{% include icon.html name="book" %}</span>참고</h2>{% endcapture %}
+<article class="c-{{ page.categories | first }}">
+<p class="meta"><a class="chip" href="/{{ page.categories | first }}/">{% assign cat = page.categories | first %}{% include icon.html name=cat %}{{ cat | upcase }}</a> {{ page.group }} <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time></p>
 <h1>{{ page.title }}</h1>
-{{ content }}
+{{ content | replace: '>증상</h2>', h0 | replace: '>원인</h2>', h1 | replace: '>원인 (추정)</h2>', h2 | replace: '>조치</h2>', h3 | replace: '>재발 방지</h2>', h4 | replace: '>참고</h2>', h5 | replace: '<p><strong>확인 정도:</strong>', '<p class="status"><strong>확인 정도</strong>' }}
 </article>
