@@ -7,7 +7,7 @@ title: 검색
 <div id="tags" class="tagbar" role="group" aria-label="태그">{% assign names = "" | split: "" %}{% for t in site.tags %}{% assign names = names | push: t[0] %}{% endfor %}{% assign names = names | sort %}{% for n in names %}<a href="?tag={{ n | url_encode }}" data-tag="{{ n | escape }}">#{{ n }} <small>{{ site.tags[n].size }}</small></a>{% endfor %}</div>
 <p id="n" class="lead" aria-live="polite">글 {{ site.posts.size }}건</p>
 <ul class="posts" id="r">
-{% assign all = site.posts | sort: "order" %}{% for post in all %}<li class="c-{{ post.categories | first }}" data-tags="|{{ post.tags | join: '|' | escape }}|" data-text="{{ post.title | escape }} {{ post.summary | escape }} {{ post.tags | join: ' ' | escape }} {{ post.content | strip_html | normalize_whitespace | escape }}"><span class="tile">{% include group-icon.html group=post.group %}</span><div><a href="{{ post.url | relative_url }}">{% include emoji.html group=post.group %} {{ post.title }}</a><p>{{ post.summary }}</p><span class="tags">{% for t in post.tags %}<a href="{{ '/search/' | relative_url }}?tag={{ t | url_encode }}">#{{ t }}</a>{% endfor %}</span></div></li>
+{% assign all = site.posts | sort: "order" %}{% for post in all %}<li class="c-{{ post.categories | first }}" data-tags="|{{ post.tags | join: '|' | escape }}|" data-text="{{ post.title | escape }} {{ post.summary | escape }} {{ post.tags | join: ' ' | escape }} {{ post.content | strip_html | normalize_whitespace | escape }}">{% include row.html post=post %}</li>
 {% endfor %}</ul>
 <p id="none" class="empty" hidden>찾는 글이 없습니다. 검색어를 줄이거나 태그를 해제해 보세요.</p>
 <script src="{{ '/assets/search.js' | relative_url }}"></script>

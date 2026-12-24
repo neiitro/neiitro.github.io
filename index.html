@@ -1,20 +1,25 @@
 ---
 layout: default
+home: true
 ---
-<section class="hero">
-<div><h1>{% include logo.html %}{{ site.title }}</h1>
-<p>{{ site.description }}</p></div>
-<svg viewBox="0 0 640 150" role="img" aria-label="요청이 WEB과 WAS를 지나고 JENNIFER가 지켜보는 구성도">
-<path class="wire" d="M40 66H600"/>
-<circle class="pk" r="5"/><circle class="pk p2" r="5"/><circle class="pk p3" r="5"/>
-<g transform="translate(140 66)"><rect x="-46" y="-30" width="92" height="60" rx="12" fill="#1a2c30" stroke="#86b6ff" stroke-width="2"/><path class="nd" stroke="#86b6ff" d="M-14 0a14 14 0 1 0 28 0a14 14 0 1 0-28 0M-14 0h28M0-14c8 6 8 22 0 28M0-14c-8 6-8 22 0 28"/><text y="50" text-anchor="middle">WEB</text></g><g transform="translate(320 66)"><rect x="-46" y="-30" width="92" height="60" rx="12" fill="#1a2c30" stroke="#ffad75" stroke-width="2"/><path class="nd" stroke="#ffad75" d="M-18-14h36v11h-36zM-18 3h36v11h-36zM-3-8.5h14M-3 8.5h14"/><circle class="led" cx="-11" cy="-8.5" r="2.5" fill="#ffad75"/><circle class="led b" cx="-11" cy="8.5" r="2.5" fill="#ffad75"/><text y="50" text-anchor="middle">WAS</text></g><g transform="translate(500 66)"><rect x="-46" y="-30" width="92" height="60" rx="12" fill="#1a2c30" stroke="#6cc7b8" stroke-width="2"/><path class="nd" stroke="#6cc7b8" d="M-22-19h44v29h-44zM-8 18h16M0 10v8"/><g stroke="#6cc7b8" stroke-width="5" stroke-linecap="round"><path class="dot" d="M-13 3h.01"/><path class="dot d2" d="M-4-4h.01"/><path class="dot d3" d="M5 3h.01"/><path class="dot d4" d="M13-10h.01"/></g><text y="50" text-anchor="middle">JENNIFER</text></g>
-</svg></section>
-<div class="cards">
-<a class="card c-web" href="{{ '/web/' | relative_url }}"><span class="tile big">{% include icon.html name="web" %}</span><b>WEB</b><span>글 {{ site.categories.web.size | default: 0 }}건</span></a>
-<a class="card c-was" href="{{ '/was/' | relative_url }}"><span class="tile big">{% include icon.html name="was" %}</span><b>WAS</b><span>글 {{ site.categories.was.size | default: 0 }}건</span></a>
-<a class="card c-jennifer" href="{{ '/jennifer/' | relative_url }}"><span class="tile big">{% include icon.html name="jennifer" %}</span><b>JENNIFER</b><span>글 {{ site.categories.jennifer.size | default: 0 }}건</span></a>
-</div>
-<h2>최근 글</h2>
-<ul class="posts">
-{% for post in site.posts limit: 10 %}<li class="c-{{ post.categories | first }}"><span class="tile">{% include group-icon.html group=post.group %}</span><div><a href="{{ post.url | relative_url }}">{% include emoji.html group=post.group %} {{ post.title }}</a><p>{{ post.summary }}</p><span class="tags">{% for t in post.tags %}<a href="{{ '/search/' | relative_url }}?tag={{ t | url_encode }}">#{{ t }}</a>{% endfor %}</span><time>{{ post.categories | first | upcase }}, {{ post.date | date: '%Y-%m-%d' }}</time></div></li>
-{% endfor %}</ul>
+<section class="intro">
+<h1>WEB·WAS·JENNIFER 이슈 기록</h1>
+<p class="lead">기술지원 현장에서 겪은 이슈와 해결 과정을 주제별로 정리했습니다. 전체 글 {{ site.posts.size }}건.</p>
+<form class="find wide" action="{{ '/search/' | relative_url }}" role="search">{% include icon.html name="search" %}<input type="search" name="q" placeholder="오류 코드, 제품명 검색" aria-label="글 검색"><button>검색</button></form>
+</section>
+<h2 class="sr">주제별 글</h2>
+<div class="topics">
+{% assign keys = "web,was,jennifer" | split: "," %}{% for k in keys %}{% assign p = site.pages | where: "layout", "category" | where: "category", k | first %}{% assign url = p.url | relative_url %}<section class="topic c-{{ k }}">
+<a class="topic-head" href="{{ url }}">{% include icon.html name=k %}<b>{{ p.title }}</b><span>{{ site.categories[k].size }}건</span></a>
+<ul>
+{% assign groups = p.groups | split: "|" %}{% for g in groups %}{% assign items = site.categories[k] | where: "group", g %}{% if items.size > 0 %}<li><a href="{{ url }}#{{ g | slugify }}">{% include group-icon.html group=g %}<span>{{ g }}</span><b>{{ items.size }}</b></a></li>
+{% endif %}{% endfor %}</ul>
+</section>
+{% endfor %}</div>
+<h2>대표 글</h2>
+<div class="picks">
+{% for f in site.data.featured %}<section class="c-{{ f.category }}">
+<h3>{{ f.name }}</h3>
+<ul>{% for s in f.posts %}{% assign post = site.posts | where: "slug", s | first %}{% if post %}<li><a class="row-title" href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.summary }}</p></li>{% endif %}{% endfor %}</ul>
+</section>
+{% endfor %}</div>

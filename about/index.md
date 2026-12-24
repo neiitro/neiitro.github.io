@@ -3,6 +3,7 @@ layout: default
 title: 소개
 ---
 # 소개
+{: .plain}
 
 WEB, WAS, JENNIFER 기술지원을 하며 겪은 이슈와 해결 과정을 정리하는 블로그입니다.
 

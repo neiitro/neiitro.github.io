@@ -7,18 +7,19 @@
 <meta name="description" content="{{ page.summary | default: site.description | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/pretendard.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="{{ '/' | relative_url }}">{% include logo.html %}{{ site.title }}</a>
 <nav aria-label="메뉴">
-<a href="{{ '/web/' | relative_url }}" class="c-web">{% include icon.html name="web" %}WEB</a>
-<a href="{{ '/was/' | relative_url }}" class="c-was">{% include icon.html name="was" %}WAS</a>
-<a href="{{ '/jennifer/' | relative_url }}" class="c-jennifer">{% include icon.html name="jennifer" %}JENNIFER</a>
-<a href="{{ '/about/' | relative_url }}" class="c-about">{% include icon.html name="about" %}소개</a>
+<a href="{{ '/web/' | relative_url }}" class="c-web"{% if page.url contains '/web/' %} aria-current="true"{% endif %}>{% include icon.html name="web" %}WEB</a>
+<a href="{{ '/was/' | relative_url }}" class="c-was"{% if page.url contains '/was/' %} aria-current="true"{% endif %}>{% include icon.html name="was" %}WAS</a>
+<a href="{{ '/jennifer/' | relative_url }}" class="c-jennifer"{% if page.url contains '/jennifer/' %} aria-current="true"{% endif %}>{% include icon.html name="jennifer" %}JENNIFER</a>
+<a href="{{ '/about/' | relative_url }}" class="c-about"{% if page.url contains '/about/' %} aria-current="true"{% endif %}>{% include icon.html name="about" %}소개</a>
 </nav>
-<form class="find" action="{{ '/search/' | relative_url }}" role="search">{% include icon.html name="search" %}<input type="search" name="q" placeholder="오류 코드, 제품명 검색" aria-label="글 검색"></form>
+{% unless page.home or page.url == "/search/" %}<form class="find" action="{{ '/search/' | relative_url }}" role="search">{% include icon.html name="search" %}<input type="search" name="q" placeholder="오류 코드, 제품명 검색" aria-label="글 검색"></form>{% endunless %}
 </div></header>
 <main class="wrap">
 {{ content }}

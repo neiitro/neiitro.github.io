@@ -1,10 +1,19 @@
 ---
 layout: default
 ---
-{% capture h0 %}><span class="tile s-symptom">{% include icon.html name="alert" %}</span>증상</h2>{% endcapture %}{% capture h1 %}><span class="tile s-cause">{% include icon.html name="search" %}</span>원인</h2>{% endcapture %}{% capture h2 %}><span class="tile s-cause">{% include icon.html name="search" %}</span>원인 (추정)</h2>{% endcapture %}{% capture h3 %}><span class="tile s-action">{% include icon.html name="wrench" %}</span>조치</h2>{% endcapture %}{% capture h4 %}><span class="tile s-prevent">{% include icon.html name="shield" %}</span>재발 방지</h2>{% endcapture %}{% capture h5 %}><span class="tile s-ref">{% include icon.html name="book" %}</span>참고</h2>{% endcapture %}
-<article class="c-{{ page.categories | first }}">
-<p class="meta"><a class="chip" href="/{{ page.categories | first }}/">{% assign cat = page.categories | first %}{% include icon.html name=cat %}{{ cat | upcase }}</a> {{ page.group }} <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time></p>
-<h1>{% include emoji.html group=page.group %} {{ page.title }}</h1>
+{% assign cat = page.categories | first %}{% capture caturl %}/{{ cat }}/{% endcapture %}{% capture h0 %}><span class="step s-symptom">{% include icon.html name="alert" %}</span>증상</h2>{% endcapture %}{% capture h1 %}><span class="step s-cause">{% include icon.html name="search" %}</span>원인</h2>{% endcapture %}{% capture h2 %}><span class="step s-cause">{% include icon.html name="search" %}</span>원인 (추정)</h2>{% endcapture %}{% capture h3 %}><span class="step s-action">{% include icon.html name="wrench" %}</span>조치</h2>{% endcapture %}{% capture h4 %}><span class="step s-prevent">{% include icon.html name="shield" %}</span>재발 방지</h2>{% endcapture %}{% capture h5 %}><span class="step s-ref">{% include icon.html name="book" %}</span>참고</h2>{% endcapture %}
+<div class="c-{{ cat }}">
+<header class="posthead">
+<p class="meta"><a class="chip" href="{{ caturl | relative_url }}">{% include icon.html name=cat %}{{ cat | upcase }}</a><a href="{{ caturl | relative_url }}#{{ page.group | slugify }}">{{ page.group }}</a><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time></p>
+<h1>{{ page.title }}</h1>
+</header>
+<div class="split post">
+<article>
 {{ content | replace: '>증상</h2>', h0 | replace: '>원인</h2>', h1 | replace: '>원인 (추정)</h2>', h2 | replace: '>조치</h2>', h3 | replace: '>재발 방지</h2>', h4 | replace: '>참고</h2>', h5 | replace: '<p><strong>확인 정도:</strong>', '<p class="status"><strong>확인 정도</strong>' }}
-<p class="tags end">{% include icon.html name="tag" %}{% for t in page.tags %}<a href="{{ '/search/' | relative_url }}?tag={{ t | url_encode }}">#{{ t }}</a>{% endfor %}</p>
+<p class="tags end">{% for t in page.tags %}<a href="{{ '/search/' | relative_url }}?tag={{ t | url_encode }}">#{{ t }}</a>{% endfor %}</p>
 </article>
+{% assign same = site.categories[cat] | where: "group", page.group | sort: "order" %}{% if same.size > 1 %}<aside class="side"><p>같은 주제의 글</p>
+<ul>{% assign n = 0 %}{% for post in same %}{% if post.url != page.url and n < 6 %}{% assign n = n | plus: 1 %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endif %}{% endfor %}</ul>
+<a class="more" href="{{ caturl | relative_url }}#{{ page.group | slugify }}">{{ page.group }} 전체 {{ same.size }}건</a></aside>{% endif %}
+</div>
+</div>
