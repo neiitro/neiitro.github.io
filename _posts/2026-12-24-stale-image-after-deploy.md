@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 34
 summary: "이미지를 교체했는데 캐시를 지우기 전까지 이전 이미지가 표시됨."
+tags: ["WebLogic"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

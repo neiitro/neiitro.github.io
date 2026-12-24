@@ -4,6 +4,7 @@ categories: jennifer
 group: ".NET·PHP·Node.js 에이전트"
 order: 15
 summary: "PM2로 실행한 애플리케이션에서 에이전트가 동작하지 않았습니다."
+tags: ["JENNIFER", "Node.js"]
 ---
 
 **확인 정도:** 처리 완료

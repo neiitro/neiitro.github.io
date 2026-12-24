@@ -4,6 +4,7 @@ categories: was
 group: "패치·업그레이드·DR"
 order: 2
 summary: "WebLogic 보안 패치 후 애플리케이션에서 라이브러리 오류가 발생함."
+tags: ["WebLogic", "패치"]
 ---
 
 **확인 정도:** 해결 확인

@@ -4,6 +4,7 @@ categories: was
 group: "패치·업그레이드·DR"
 order: 5
 summary: "SSO 로그인의 인증서 검증 단계에서 UnsatisfiedLinkError와 no <라이브러리명> in java.library.path가 발생함."
+tags: ["SSL/TLS", "패치"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

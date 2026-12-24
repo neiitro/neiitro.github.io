@@ -4,6 +4,7 @@ categories: was
 group: "패치·업그레이드·DR"
 order: 10
 summary: "OPatch가 JDK를 찾지 못하거나 UnsupportedClassVersionError로 실패함."
+tags: ["OPatch"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

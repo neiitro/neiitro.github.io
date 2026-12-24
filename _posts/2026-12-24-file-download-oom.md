@@ -4,6 +4,7 @@ categories: was
 group: "성능·자원 장애"
 order: 22
 summary: "몇 분 사이에 실행 스레드가 급증하고 OutOfMemoryError로 WebLogic이 자동 종료됨."
+tags: ["WebLogic", "메모리"]
 ---
 
 **확인 정도:** 서비스는 복구, 근본 원인은 추정

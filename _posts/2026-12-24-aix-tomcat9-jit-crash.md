@@ -4,6 +4,7 @@ categories: was
 group: "Tomcat"
 order: 43
 summary: "Tomcat이 배포 중 Segmentation error로 종료되어 shutdown.sh가 Connection refused로 실패함."
+tags: ["Tomcat", "AIX", "JVM 크래시"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

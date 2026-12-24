@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 37
 summary: "tmp/_WL_user 하위에 upload_*.tmp 파일이 계속 쌓임."
+tags: ["배포"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

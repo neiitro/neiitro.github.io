@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 39
 summary: "애플리케이션 라이선스 교체 후 리포트 솔루션에서 ERS-90001 resource not found가 발생함."
+tags: ["SSL/TLS"]
 ---
 
 **확인 정도:** 원인 또는 영향 확인

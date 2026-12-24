@@ -4,6 +4,7 @@ categories: jennifer
 group: "서버"
 order: 3
 summary: "영구키로 교체한 뒤 라이선스가 인식되지 않았습니다."
+tags: ["JENNIFER", "라이선스"]
 ---
 
 **확인 정도:** 처리 완료

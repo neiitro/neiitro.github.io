@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 29
 summary: "종료 스크립트가 루프백 주소로는 실패하고 실제 IP로는 정상 동작함."
+tags: ["WebLogic"]
 ---
 
 **확인 정도:** 원인 미확정, 확인 방법 정리

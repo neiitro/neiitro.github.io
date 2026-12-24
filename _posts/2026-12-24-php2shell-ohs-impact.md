@@ -4,6 +4,7 @@ categories: web
 group: "운영·보안"
 order: 15
 summary: "PHP 원격 코드 실행 취약점(PHP2Shell)이 공개되어 OHS 영향 여부를 점검함."
+tags: ["OHS", "보안"]
 ---
 
 **확인 정도:** 원인 또는 영향 확인

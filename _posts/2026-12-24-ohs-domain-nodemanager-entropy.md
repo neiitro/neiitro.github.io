@@ -4,6 +4,7 @@ categories: web
 group: "OHS 설치·패치"
 order: 7
 summary: "WLST 도메인 생성 스크립트가 1행에서 SyntaxError로 실패."
+tags: ["OHS"]
 ---
 
 **확인 정도:** 해결 확인

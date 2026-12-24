@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 35
 summary: "setDomainEnv.sh에 CLASSPATH와 EXT_PRE_CLASSPATH를 넣었지만 적용되지 않음."
+tags: ["WebLogic"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

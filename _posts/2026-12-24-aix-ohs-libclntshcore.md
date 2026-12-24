@@ -4,6 +4,7 @@ categories: web
 group: "OHS 설치·패치"
 order: 9
 summary: "OHS 기동 시 libclntshcore.a를 읽지 못해 0509-153, 0509-026 input or output error가 발생하고 exit 255로 종료됨."
+tags: ["OHS", "AIX"]
 ---
 
 **확인 정도:** 원인 미확정, 확인 방법 정리

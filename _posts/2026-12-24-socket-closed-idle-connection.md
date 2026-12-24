@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 40
 summary: "전용 연계 라이브러리가 헤더를 보내는 단계에서 Socket closed 오류가 발생함."
+tags: ["WebLogic"]
 ---
 
 **확인 정도:** 원인 미확정, 확인 방법 정리

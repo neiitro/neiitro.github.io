@@ -4,6 +4,7 @@ categories: was
 group: "패치·업그레이드·DR"
 order: 3
 summary: "WebLogic 14.1.1.0 패치 후 weblogic.servlet.ServletServlet 관련 오류가 발생함."
+tags: ["WebLogic", "패치", "배포"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

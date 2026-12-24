@@ -4,6 +4,7 @@ categories: was
 group: "성능·자원 장애"
 order: 20
 summary: "피벗 리포트 요청이 수 분씩 걸리며 STUCK이 발생하고, 이후 OutOfMemoryError로 서버가 중단됨."
+tags: ["메모리", "스레드"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

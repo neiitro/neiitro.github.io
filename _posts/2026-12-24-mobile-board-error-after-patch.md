@@ -4,6 +4,7 @@ categories: was
 group: "패치·업그레이드·DR"
 order: 7
 summary: "모바일 앱에서 게시판 상세를 열면 일반 오류 팝업이 표시되고 WebLogic 로그에는 오류가 없음."
+tags: ["WebLogic", "패치"]
 ---
 
 **확인 정도:** 원인 미확정, 확인 방법 정리

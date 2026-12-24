@@ -4,6 +4,7 @@ categories: jennifer
 group: "Java 에이전트"
 order: 9
 summary: "JDK 17과 Tomcat 10 환경에서 외부 연동 API가 두 번 호출됐습니다."
+tags: ["JENNIFER", "JDK"]
 ---
 
 **확인 정도:** 처리 완료

@@ -4,6 +4,7 @@ categories: web
 group: "OHS 설치·패치"
 order: 8
 summary: "OHS를 12.2.1.4 엔진으로 교체한 뒤 No X509TrustManager implementation available로 nmConnect가 실패하고 OHS가 기동되지 않음."
+tags: ["OHS", "SSL/TLS"]
 ---
 
 **확인 정도:** 해결 확인

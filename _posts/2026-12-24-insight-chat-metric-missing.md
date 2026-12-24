@@ -4,6 +4,7 @@ categories: jennifer
 group: "인사이트·LLM·MCP"
 order: 23
 summary: "뷰서버 5.6.5에서 인사이트 챗이 메트릭 정보를 조회하지 못했습니다."
+tags: ["JENNIFER", "LLM"]
 ---
 
 **확인 정도:** 처리 완료

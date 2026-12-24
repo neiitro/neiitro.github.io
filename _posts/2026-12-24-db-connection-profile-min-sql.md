@@ -4,6 +4,7 @@ categories: jennifer
 group: "Java 에이전트"
 order: 11
 summary: "min_sql로 SQL 수집은 줄었지만 DB_OPEN/CLOSE_CONNECTION이 계속 수집됐습니다."
+tags: ["JENNIFER", "DB"]
 ---
 
 **확인 정도:** 처리 완료

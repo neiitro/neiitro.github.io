@@ -12,6 +12,7 @@ https://ehdrn9459.github.io
 title: "글 제목"
 categories: was
 summary: 목록에 보일 한 줄 요약
+tags: ["WebLogic", "패치"]
 ---
 ```
 

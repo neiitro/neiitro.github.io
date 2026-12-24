@@ -4,6 +4,7 @@ categories: web
 group: "운영·보안"
 order: 14
 summary: "보안 점검에서 외부 URL의 /bea_wls_internal/이 200으로 응답한다는 지적을 받음."
+tags: ["WebLogic", "보안"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

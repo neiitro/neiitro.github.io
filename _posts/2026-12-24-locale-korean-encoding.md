@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 31
 summary: "Solaris에서 ko_KR.EUC is unsupported 메시지와 웹 화면 한글 깨짐이 발생함."
+tags: ["WebLogic", "인코딩"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

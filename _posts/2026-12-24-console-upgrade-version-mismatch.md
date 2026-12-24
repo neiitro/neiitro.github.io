@@ -4,6 +4,7 @@ categories: jennifer
 group: "서버"
 order: 1
 summary: "5.6.4.8에서 5.7.0.6으로 콘솔 업그레이드가 실패하고 버전 불일치 오류가 발생했습니다."
+tags: ["JENNIFER"]
 ---
 
 **확인 정도:** 처리 완료

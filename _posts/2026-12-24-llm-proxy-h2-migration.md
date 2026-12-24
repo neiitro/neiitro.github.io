@@ -4,6 +4,7 @@ categories: jennifer
 group: "인사이트·LLM·MCP"
 order: 21
 summary: "LLM 프록시(server.llm)를 패치한 뒤 에러가 발생했습니다."
+tags: ["JENNIFER", "패치", "LLM"]
 ---
 
 **확인 정도:** 처리 완료

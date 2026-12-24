@@ -4,6 +4,7 @@ categories: web
 group: "OHS 설치·패치"
 order: 4
 summary: "사일런트 설치 약 90% 지점에서 설치기 내장 IBM J9 JVM이 Segmentation error로 종료됨."
+tags: ["OHS", "AIX", "JVM 크래시"]
 ---
 
 **확인 정도:** 해결 확인

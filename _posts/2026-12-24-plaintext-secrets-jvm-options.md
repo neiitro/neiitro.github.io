@@ -4,6 +4,7 @@ categories: was
 group: "보안"
 order: 49
 summary: "암호화 비밀번호가 JVM 옵션과 .out 로그에 평문으로 표시됨."
+tags: ["WebLogic", "보안"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

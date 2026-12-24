@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 32
 summary: "배포 시 web.xml에서 cvc-complex-type.2.3 오류가 발생함."
+tags: ["배포"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

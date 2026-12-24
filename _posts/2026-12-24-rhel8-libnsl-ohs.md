@@ -4,6 +4,7 @@ categories: web
 group: "OHS 설치·패치"
 order: 6
 summary: "OHS 12.1.3 설치 중 libocci.so 링크 오류로 중단됨."
+tags: ["OHS"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

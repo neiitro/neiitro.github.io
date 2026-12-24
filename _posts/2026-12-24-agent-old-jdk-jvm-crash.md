@@ -4,6 +4,7 @@ categories: jennifer
 group: "Java 에이전트"
 order: 7
 summary: "에이전트를 설치한 뒤 Tomcat 기동 중 JVM이 비정상 종료됐습니다."
+tags: ["JENNIFER", "Tomcat", "JVM 크래시"]
 ---
 
 **확인 정도:** 처리 완료

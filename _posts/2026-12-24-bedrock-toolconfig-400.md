@@ -4,6 +4,7 @@ categories: jennifer
 group: "인사이트·LLM·MCP"
 order: 22
 summary: "도구 실행 후 응답 단계에서 400 오류가 발생했습니다."
+tags: ["JENNIFER", "LLM"]
 ---
 
 **확인 정도:** 처리 완료

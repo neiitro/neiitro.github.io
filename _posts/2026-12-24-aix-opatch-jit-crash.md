@@ -4,6 +4,7 @@ categories: web
 group: "OHS 설치·패치"
 order: 5
 summary: "OPatch 적용 중 JVM이 크래시로 종료됨."
+tags: ["OHS", "AIX", "OPatch", "패치", "JVM 크래시"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

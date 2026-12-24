@@ -4,6 +4,7 @@ categories: jennifer
 group: "서버"
 order: 2
 summary: "Windows 2016에서 2025로 이관한 뒤 메뉴명이 깨지고 관리자·도메인 생성 화면이 나왔으며, no license found가 발생했습니다."
+tags: ["JENNIFER", "Windows", "라이선스"]
 ---
 
 **확인 정도:** 처리 완료

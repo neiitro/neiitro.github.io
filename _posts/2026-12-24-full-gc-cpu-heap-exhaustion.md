@@ -4,6 +4,7 @@ categories: was
 group: "성능·자원 장애"
 order: 19
 summary: "WAS CPU가 급증하고 응답시간이 크게 늘어 인스턴스를 강제로 재기동함."
+tags: ["메모리"]
 ---
 
 **확인 정도:** 서비스는 복구, 근본 원인은 추정

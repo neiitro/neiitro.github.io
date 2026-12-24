@@ -4,6 +4,7 @@ categories: jennifer
 group: "Kubernetes"
 order: 19
 summary: "ConfigMap으로 넣은 JVM 옵션이 웹훅 삽입 후 적용되지 않았습니다."
+tags: ["JENNIFER", "Kubernetes"]
 ---
 
 **확인 정도:** 처리 완료

@@ -4,6 +4,7 @@ categories: jennifer
 group: "서버"
 order: 4
 summary: "통계 조회가 30초를 넘기면 DataServerCallFailException이 발생했습니다."
+tags: ["JENNIFER"]
 ---
 
 **확인 정도:** 처리 완료

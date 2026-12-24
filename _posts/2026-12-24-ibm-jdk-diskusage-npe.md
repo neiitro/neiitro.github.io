@@ -4,6 +4,7 @@ categories: jennifer
 group: "Java 에이전트"
 order: 8
 summary: "IBM JDK 1.8과 WebSphere 환경에서 aries.control.util.DiskUsage NPE가 발생했습니다."
+tags: ["JENNIFER", "AIX", "JDK"]
 ---
 
 **확인 정도:** 처리 완료

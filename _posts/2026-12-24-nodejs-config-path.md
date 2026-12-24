@@ -4,6 +4,7 @@ categories: jennifer
 group: ".NET·PHP·Node.js 에이전트"
 order: 17
 summary: "지정한 위치의 jennifer.toml을 읽지 못했습니다."
+tags: ["JENNIFER", "Node.js"]
 ---
 
 **확인 정도:** 처리 완료

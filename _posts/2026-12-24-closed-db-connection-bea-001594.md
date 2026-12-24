@@ -4,6 +4,7 @@ categories: was
 group: "성능·자원 장애"
 order: 25
 summary: "BEA-001594와 connection is already closed 오류로 화면 조회가 실패함."
+tags: ["WebLogic", "DB"]
 ---
 
 **확인 정도:** 원인 미확정, 확인 방법 정리

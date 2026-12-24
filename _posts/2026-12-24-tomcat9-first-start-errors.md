@@ -4,6 +4,7 @@ categories: was
 group: "Tomcat"
 order: 42
 summary: "BASEDIR environment variable is needed, AJP 커넥터 기동 실패, Address already in use가 차례로 발생함."
+tags: ["Tomcat", "AIX"]
 ---
 
 **확인 정도:** 해결 확인

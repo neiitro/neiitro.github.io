@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 38
 summary: "문서 수신 스케줄러가 JSchException: Auth fail로 SFTP 접속에 실패함."
+tags: ["WebLogic"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

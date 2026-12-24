@@ -4,6 +4,7 @@ categories: jennifer
 group: ".NET·PHP·Node.js 에이전트"
 order: 13
 summary: "요청이 없는 동안 에이전트가 Stopped로 표시됩니다."
+tags: ["JENNIFER", ".NET"]
 ---
 
 **확인 정도:** 원인 확인, 해결 방법 정리

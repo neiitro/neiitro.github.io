@@ -47,3 +47,52 @@ article h2{display:flex;align-items:center;gap:12px}
 .status{display:inline-block;margin:4px 0 0;padding:4px 12px;border-radius:6px;background:var(--code);font-size:15px}.status strong{margin-right:6px}
 a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
 @media(max-width:520px){.card{padding:14px 12px}.card b{font-size:16px}.posts li{gap:12px}}
+.top .wrap,main.wrap,footer.wrap{max-width:860px}
+.brand{display:inline-flex;align-items:center;gap:9px}.logo{width:30px;height:30px;flex:none}
+.emoji{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-weight:400}
+.find{display:flex;align-items:center;gap:8px;padding:0 12px;border:1px solid var(--line);border-radius:8px;color:var(--sub);flex:0 1 230px}
+.find:focus-within{border-color:var(--link);outline:1px solid var(--link)}
+.find input{flex:1;min-width:0;height:38px;border:0;background:none;color:var(--fg);font:inherit;font-size:15px;outline:0}
+.find input::placeholder{color:var(--sub);opacity:1}
+.find.wide{margin-top:16px}.find.wide input{height:50px;font-size:17px}
+.tags{display:flex;flex-wrap:wrap;gap:2px 12px}
+.posts .tags a,.tags a{font-size:14px;font-weight:400;color:var(--sub);text-decoration:none}.posts .tags a:hover,.tags a:hover{color:var(--link);text-decoration:underline}
+.tags.end{align-items:center;gap:4px 14px;margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--sub)}.tags.end a{font-size:15px}
+.tagbar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.tagbar a{padding:4px 11px;border:1px solid var(--line);border-radius:7px;color:var(--fg);font-size:15px;text-decoration:none}
+.tagbar small{color:var(--sub)}.tagbar a:hover{border-color:var(--link)}
+.tagbar a[aria-current]{background:var(--link);border-color:var(--link);color:var(--bg)}.tagbar a[aria-current] small{color:inherit}
+[hidden]{display:none!important}
+.hero{background:#101c1f;color:#eaf1f1;border-radius:14px;padding:32px 32px 18px;overflow:hidden}
+.hero h1{display:flex;align-items:center;gap:14px;font-size:38px;margin:0 0 6px}.hero .logo{width:46px;height:46px}
+.hero p{margin:0;color:#b4c4c6}
+.hero>svg{display:block;width:100%;height:auto;margin-top:18px}
+.hero text{fill:#eaf1f1;font-size:15px;font-weight:700}
+.wire{stroke:#3a5358;stroke-width:2;stroke-dasharray:5 6}.nd{fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.pk{fill:#ffd08a;offset-path:path("M40 66H600");offset-distance:50%}
+.pk.p2{offset-distance:4%}.pk.p3{offset-distance:96%}
+@media(max-width:760px){.find{flex:1 1 100%}}
+@media(max-width:520px){.hero{padding:24px 18px 12px}.hero h1{font-size:31px}.hero text{font-size:20px}}
+@media(prefers-reduced-motion:no-preference){
+.pk{animation:go 5s linear infinite}.pk.p2{animation-delay:-1.7s}.pk.p3{animation-delay:-3.3s}
+.led{animation:blink 1.6s steps(2,jump-none) infinite}.led.b{animation-delay:-.7s}
+.i *,.i{transform-box:view-box;transform-origin:center}
+.hero .draw,.tile.big .draw,nav .i-jennifer .draw,article h2 .draw{stroke-dasharray:100;animation:draw 3.2s ease-in-out infinite}
+.tile.big .spin3,nav .spin3{animation:turn 4s ease-in-out infinite}
+article h2 .i-alert{animation:pop 2.4s ease-in-out infinite}
+article h2 .i-search{animation:look 3.4s ease-in-out infinite}
+article h2 .i-wrench{animation:swing 2.6s ease-in-out infinite}
+.posts li:hover .i-refresh{animation:spin 1.4s linear infinite}
+.posts li:hover .needle{transform-origin:12px 14px;animation:needle 1.2s ease-in-out infinite alternate}
+.posts li:hover .tile .i:not(.i-refresh):not(.i-gauge){animation:pop 1s ease-in-out infinite}
+.posts li:hover .emoji,h1:hover .emoji{display:inline-block;animation:swing .9s ease-in-out infinite}
+}
+@keyframes go{from{offset-distance:0}to{offset-distance:100%}}
+@keyframes blink{from{opacity:1}to{opacity:.2}}
+@keyframes draw{0%{stroke-dashoffset:100}45%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+@keyframes turn{50%{transform:scaleX(.15)}}
+@keyframes pop{50%{transform:scale(1.18)}}
+@keyframes look{25%{transform:translate(-2px,1px)}60%{transform:translate(2px,-1px)}}
+@keyframes swing{25%{transform:rotate(-16deg)}65%{transform:rotate(14deg)}}
+@keyframes spin{to{transform:rotate(-360deg)}}
+@keyframes needle{from{transform:rotate(-70deg)}to{transform:rotate(12deg)}}

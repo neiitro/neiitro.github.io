@@ -4,6 +4,7 @@ categories: web
 group: "운영·보안"
 order: 13
 summary: "웹 화면에 No backend server available for connection: timed out after 40 seconds or idempotent set to OFF가 표시됨."
+tags: ["WebLogic"]
 ---
 
 **확인 정도:** 원인 미확정, 확인 방법 정리

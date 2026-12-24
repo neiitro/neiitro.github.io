@@ -4,6 +4,7 @@ categories: web
 group: "운영·보안"
 order: 12
 summary: "점검 이미지 전환 규칙을 넣었지만 HTTPS 접속에는 업무 화면이 표시됨."
+tags: ["OHS"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

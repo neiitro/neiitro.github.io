@@ -4,6 +4,7 @@ categories: was
 group: "패치·업그레이드·DR"
 order: 9
 summary: "패치 실패로 원복하고 재기동한 뒤 조회 SQL에서 ORA-01861이 발생함."
+tags: ["패치", "DB"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

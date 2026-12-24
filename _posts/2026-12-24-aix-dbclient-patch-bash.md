@@ -4,6 +4,7 @@ categories: web
 group: "OHS 설치·패치"
 order: 10
 summary: "AIX에서 패치 34761383의 changePerm.sh 실행 중 rbScript.sh를 찾을 수 없다는 오류로 롤백 단계가 멈춤."
+tags: ["AIX", "패치", "DB"]
 ---
 
 **확인 정도:** 해결 확인

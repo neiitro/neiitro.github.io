@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 33
 summary: "서버는 RUNNING이지만 애플리케이션이 BEA-149205와 NullPointerException으로 초기화되지 않음."
+tags: ["WebLogic", "배포"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

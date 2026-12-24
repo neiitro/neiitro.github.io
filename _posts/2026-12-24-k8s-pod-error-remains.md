@@ -4,6 +4,7 @@ categories: jennifer
 group: "Kubernetes"
 order: 20
 summary: "제니퍼 화면에서 Pod는 Error, 컨테이너는 Terminated, 재시작은 0회로 계속 표시됩니다."
+tags: ["JENNIFER", "Kubernetes"]
 ---
 
 **확인 정도:** 원인 확인, 해결 방법 정리

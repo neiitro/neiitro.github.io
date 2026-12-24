@@ -4,6 +4,7 @@ categories: jennifer
 group: "서버"
 order: 5
 summary: "뷰서버 로그에 1006 Session Closed가 반복됩니다."
+tags: ["JENNIFER"]
 ---
 
 **확인 정도:** 처리 완료

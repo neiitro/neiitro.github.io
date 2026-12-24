@@ -4,6 +4,7 @@ categories: was
 group: "패치·업그레이드·DR"
 order: 11
 summary: "패치 적용 중 인벤토리의 compDef.xml 수정에 실패하고 시스템을 복원할 수 없다는 메시지가 나옴."
+tags: ["WebLogic", "패치"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

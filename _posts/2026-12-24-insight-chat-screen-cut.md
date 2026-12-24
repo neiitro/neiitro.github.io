@@ -4,6 +4,7 @@ categories: jennifer
 group: "인사이트·LLM·MCP"
 order: 24
 summary: "뷰서버 5.6.x 인사이트 챗에서 질문하면 오른쪽 화면이 잘렸습니다."
+tags: ["JENNIFER", "LLM"]
 ---
 
 **확인 정도:** 처리 완료

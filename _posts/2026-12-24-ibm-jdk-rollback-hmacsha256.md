@@ -4,6 +4,7 @@ categories: was
 group: "패치·업그레이드·DR"
 order: 12
 summary: "AIX에서 WebLogic 엔진과 IBM JDK 8을 원복했지만 기동 초기에 HmacSHA256 초기화가 실패함."
+tags: ["WebLogic", "AIX", "JDK"]
 ---
 
 **확인 정도:** 해결 확인

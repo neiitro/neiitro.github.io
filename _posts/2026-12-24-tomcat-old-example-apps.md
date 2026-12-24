@@ -4,6 +4,7 @@ categories: was
 group: "Tomcat"
 order: 44
 summary: "JDK 1.6 Tomcat의 웹앱을 Tomcat 9로 복사한 뒤 /balancer와 /jsp-examples가 기동하지 못함."
+tags: ["Tomcat"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

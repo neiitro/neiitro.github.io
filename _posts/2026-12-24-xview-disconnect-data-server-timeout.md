@@ -4,6 +4,7 @@ categories: jennifer
 group: "서버"
 order: 1
 summary: "X-View가 끊기고 차트와 인스턴스 목록이 갱신되지 않음."
+tags: ["JENNIFER"]
 ---
 
 **확인 정도:** 원인 미확정, 확인 방법 정리

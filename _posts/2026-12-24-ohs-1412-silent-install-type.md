@@ -4,6 +4,7 @@ categories: web
 group: "OHS 설치·패치"
 order: 11
 summary: "응답 파일에 설치 유형을 입력했는데도 찾을 수 없다는 오류로 설치되지 않음."
+tags: ["OHS"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

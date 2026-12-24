@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 36
 summary: "setDomainEnv.sh가 JAVA_VENDOR 미정의 오류로 중단되고 WLST 클래스도 찾지 못함."
+tags: ["WebLogic"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

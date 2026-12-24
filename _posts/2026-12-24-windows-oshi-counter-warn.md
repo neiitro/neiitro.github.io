@@ -4,6 +4,7 @@ categories: jennifer
 group: "서버"
 order: 6
 summary: "Windows 데이터서버에 CPU 성능 카운터 조회 실패 WARN 로그가 반복됩니다."
+tags: ["JENNIFER", "Windows"]
 ---
 
 **확인 정도:** 처리 완료

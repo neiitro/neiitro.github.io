@@ -4,6 +4,7 @@ categories: jennifer
 group: "인사이트·LLM·MCP"
 order: 25
 summary: "브라우저 내장 LLM을 쓸 때마다 모델을 다시 다운로드합니다."
+tags: ["JENNIFER", "LLM"]
 ---
 
 **확인 정도:** 처리 완료

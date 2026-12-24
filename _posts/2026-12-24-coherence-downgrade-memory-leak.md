@@ -4,6 +4,7 @@ categories: was
 group: "패치·업그레이드·DR"
 order: 4
 summary: "WebLogic 12.1.3 신규 엔진과 패치를 적용한 뒤 힙 사용률이 약 90%에서 내려오지 않음."
+tags: ["WebLogic", "패치", "메모리"]
 ---
 
 **확인 정도:** 원인 또는 영향 확인

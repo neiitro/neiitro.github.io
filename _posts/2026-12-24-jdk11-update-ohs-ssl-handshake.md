@@ -4,6 +4,7 @@ categories: web
 group: "TLS·SSL"
 order: 2
 summary: "연계 서버의 JDK 11을 보안 업데이트한 뒤 특정 OHS와의 API 통신에서만 SSLHandshakeException 발생."
+tags: ["OHS", "SSL/TLS", "JDK"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

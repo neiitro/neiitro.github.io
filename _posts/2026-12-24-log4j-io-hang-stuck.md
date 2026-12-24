@@ -4,6 +4,7 @@ categories: was
 group: "성능·자원 장애"
 order: 23
 summary: "STUCK 스레드와 CLOSE_WAIT가 쌓이고 종료 스크립트와 kill이 듣지 않음."
+tags: ["스레드"]
 ---
 
 **확인 정도:** 서비스는 복구, 근본 원인은 추정

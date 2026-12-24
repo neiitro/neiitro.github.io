@@ -4,6 +4,7 @@ categories: jennifer
 group: "인사이트·LLM·MCP"
 order: 26
 summary: "AWS DevOps Agent는 HTTPS 주소만 등록할 수 있는데 제니퍼 MCP는 HTTP로만 열립니다."
+tags: ["JENNIFER", "MCP"]
 ---
 
 **확인 정도:** 원인 확인, 해결 방법 정리

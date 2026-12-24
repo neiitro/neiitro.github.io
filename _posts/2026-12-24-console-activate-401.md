@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 26
 summary: "콘솔에서 변경사항을 활성화하면 Deployer:149150 ... response code 401이 나오고 타임아웃됨."
+tags: ["WebLogic"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

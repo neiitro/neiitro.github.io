@@ -4,6 +4,7 @@ categories: jennifer
 group: "Java 에이전트"
 order: 10
 summary: "WebLogic 12c로 업그레이드한 뒤 IOException이 발생했습니다."
+tags: ["JENNIFER", "WebLogic"]
 ---
 
 **확인 정도:** 처리 완료

@@ -4,6 +4,7 @@ categories: web
 group: "TLS·SSL"
 order: 3
 summary: "RC4·DES를 빼고 TLS_RSA_WITH_AES_*만 지정하면 OHS-2056으로 SSL 포트가 열리지 않음."
+tags: ["OHS", "SSL/TLS"]
 ---
 
 **확인 정도:** 원인 또는 영향 확인

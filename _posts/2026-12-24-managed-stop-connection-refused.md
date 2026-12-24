@@ -4,6 +4,7 @@ categories: was
 group: "기동·설정·배포·연계"
 order: 28
 summary: "종료 스크립트가 Connection refused로 실패해 프로세스를 kill로 종료함."
+tags: ["WebLogic"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

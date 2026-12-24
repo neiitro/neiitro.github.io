@@ -4,6 +4,7 @@ categories: was
 group: "패치·업그레이드·DR"
 order: 18
 summary: "기존 관리 서버를 내리고 신규 관리 서버가 같은 포트를 쓰자 ServerIdentity failed validation, downgrading to anonymous가 기록됨."
+tags: ["WebLogic"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

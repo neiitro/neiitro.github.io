@@ -4,6 +4,7 @@ categories: was
 group: "패치·업그레이드·DR"
 order: 14
 summary: "WLST로 도메인을 만들 때 InvalidKeyException: Illegal key size가 발생함."
+tags: ["WebLogic"]
 ---
 
 **확인 정도:** 조치 방향 정리, 적용 결과는 미확인

@@ -4,6 +4,7 @@ categories: was
 group: "보안"
 order: 45
 summary: 인증 없이 서버 장악이 가능한 9.8점 4건을 포함한 WebLogic Server 취약점 9건과 대응 순서입니다.
+tags: ["WebLogic", "패치", "보안"]
 ---
 
 Oracle은 2026년 8월 18일 Critical Security Patch Update에서 WebLogic Server 취약점 9건을 수정했습니다. 이 가운데 9.8점 4건은 **인증 없이** 원격에서 비교적 쉽게 서버를 장악할 수 있어 먼저 조치해야 합니다.
