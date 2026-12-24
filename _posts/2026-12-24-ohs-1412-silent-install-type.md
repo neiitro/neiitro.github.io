@@ -18,7 +18,7 @@ summary: "응답 파일에 설치 유형을 입력했는데도 찾을 수 없다
 
 ## 조치
 
-`cat -A`로 숨은 문자를 확인하고, GUI 설치기의 Save Response File로 만든 값을 그대로 쓰도록 안내.
+`cat -A`로 숨은 문자를 확인하고, GUI 설치기의 Save Response File로 만든 값을 그대로 사용.
 
 ## 재발 방지
 

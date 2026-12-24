@@ -15,7 +15,7 @@ summary: 목록에 보일 한 줄 요약
 ---
 ```
 
-`categories`에는 `web`, `was`, `jennifer` 중 하나를 씁니다. `web`과 `was` 글은 `group`에 분류 페이지의 소제목(예: "보안")과 `order`(숫자)도 적어야 목록에 나옵니다.
+`categories`에는 `web`, `was`, `jennifer` 중 하나를 씁니다. 글마다 `group`에 분류 페이지의 소제목(예: "보안")과 `order`(숫자)도 적어야 목록에 나옵니다.
 
 ## 올리기 전 확인
 

@@ -1,7 +1,7 @@
 ---
 title: "X-View 화면 끊김과 다수 도메인 동시 타임아웃"
 categories: jennifer
-group: "운영"
+group: "서버"
 order: 1
 summary: "X-View가 끊기고 차트와 인스턴스 목록이 갱신되지 않음."
 ---
