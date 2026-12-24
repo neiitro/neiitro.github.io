@@ -5,5 +5,5 @@ layout: default
 <p class="lead">{{ site.description }}</p>
 <h2>최근 글</h2>
 <ul class="posts">
-{% for post in site.posts limit: 20 %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.summary }}</p><time>{{ post.categories | first | upcase }}, {{ post.date | date: '%Y-%m-%d' }}</time></li>
+{% for post in site.posts limit: 10 %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.summary }}</p><time>{{ post.categories | first | upcase }}, {{ post.date | date: '%Y-%m-%d' }}</time></li>
 {% endfor %}</ul>

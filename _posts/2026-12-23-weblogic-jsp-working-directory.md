@@ -1,6 +1,8 @@
 ---
 title: "WebLogic JSP 컴파일 디렉토리 위치와 캐시 초기화"
 categories: was
+group: "기동·설정·배포·연계"
+order: 37
 summary: JSP나 클래스를 고쳤는데 반영되지 않을 때 확인할 작업 디렉토리와 초기화 순서입니다.
 ---
 

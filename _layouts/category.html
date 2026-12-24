@@ -4,7 +4,9 @@ layout: default
 <h1>{{ page.title }}</h1>
 <p class="lead">{{ page.summary }}</p>
 {% assign list = site.categories[page.category] %}
-{% if list %}<ul class="posts">
-{% for post in list %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.summary }}</p><time>{{ post.date | date: '%Y-%m-%d' }}</time></li>
+{% if list %}{% assign groups = page.groups | split: "|" %}{% for g in groups %}{% assign items = list | where: "group", g | sort: "order" %}{% if items.size > 0 %}<h2>{{ g }} <span class="count">{{ items.size }}</span></h2>
+<ul class="posts">
+{% for post in items %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><p>{{ post.summary }}</p></li>
 {% endfor %}</ul>
+{% endif %}{% endfor %}
 {% else %}<p class="empty">아직 등록된 글이 없습니다.</p>{% endif %}

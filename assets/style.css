@@ -26,3 +26,4 @@ pre code{padding:0;background:none;overflow-wrap:normal;word-break:normal}
 table{display:block;overflow-x:auto;border-collapse:collapse;font-size:15px}
 th,td{border-bottom:1px solid var(--line);padding:8px 14px 8px 0;text-align:left;white-space:nowrap}
 footer{border-top:1px solid var(--line);padding-top:20px;padding-bottom:36px;font-size:14px}
+.count{color:var(--sub);font-size:16px;font-weight:400}

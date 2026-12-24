@@ -1,6 +1,8 @@
 ---
 title: "WebLogic 2026년 8월 보안 패치: Core 취약점 9건 정리"
 categories: was
+group: "보안"
+order: 45
 summary: 인증 없이 서버 장악이 가능한 9.8점 4건을 포함한 WebLogic Server 취약점 9건과 대응 순서입니다.
 ---
 
